@@ -8,5 +8,4 @@ TestTriangle is one of [Richèl Bilderbeek's testing tools](https://richelbilder
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/TestTriangle)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
